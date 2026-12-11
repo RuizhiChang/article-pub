@@ -1,0 +1,41 @@
+# Think Interview: Philosophy and Food
+
+**Author(s)**: Suki Finn, Stephen Law  
+*Think* Vol. 25, Issue 74 · 2026/12/10 · [DOI 10.1017/S1477175626101158](https://doi.org/10.1017/S1477175626101158)  
+Source: https://www.cambridge.org/core/journals/think/article/think-interview-philosophy-and-food/C622DEE1FE74B4886E3F15008AB5C6DF
+
+## Abstract
+
+A short interview with Suki Finn on her new book, What’s in a Doughnut Hole? And Other Philosophical Food for Thought. The book explores key philosophical ideas using food as illustrations.
+
+---
+
+Stephen Law (SL): Suki, your latest book *What’s in a Doughnut Hole? And Other Philosophical Food for Thought* (Icon Books, 2026) uses food to illustrate some classic philosophical puzzles and paradoxes. How did you come up with the idea?
+
+Suki Finn (SF): I like to think and I like to eat and sometimes these happen simultaneously on the same thing, where I am thinking about what I am eating (though not when I am really hungry). Food can raise specific philosophical questions that other entities might not do quite so directly – for instance, the ethics of veganism or the metaphysics of ‘you are what you eat’. But those were not necessarily what led me to the idea for this book, nor are they the questions I explore in the chapters – rather, I was inspired by how food items can provide tangible examples for abstract puzzles in philosophy that can aid in wrapping our heads around the issues they represent. A classic instance of this is known as the Sorites paradox – the paradox of the heap – which famously utilizes rice to ask how many grains make a heap, in order to highlight puzzles of vagueness. In the book I could not resist also using this example, but I go for a biryani, specifically, as a much more exciting and delicious heap. I’m motivated as a public academic to help bring philosophy back down from the (very white) ivory (very inaccessible) tower that the discipline has unfortunately come to be affiliated with, and this book is part of my attempt to do so. Thinking and eating are commonplace aspects of human experience, and so by using ordinary language (and lots of silly jokes and puns) the book aims to situate philosophy in the everyday. I use situations from my own human experience, beginning with that of the doughnut hole, in memory of my Grandpa who used to say that the hole was the best bit.
+
+SL: The book title asks ‘What’s in a doughnut hole?’ Is there something philosophically puzzling about holes?
+
+SF: Yes! Very much so. We can ask whether there *really are* holes, in and of themselves, as opposed to the term ‘hole’ being a misleading name that attempts (and perhaps fails) to refer to the spaces in a perforated thing. Thinking about holes, gaps, voids, vacuums, and other such ‘entities’ leads us to question whether they are existent things, non-existent things, or not things at all; whether they are the absence of presence, or the presence of absence; whether the absence of material creates the presence of immaterial; and many more issues in ontology regarding the very ‘fabric’ of our world. I take the philosophical puzzles about holes to be a variant on the theme of nothingness, which comes up a few times in the book, a taster of which can be read in an earlier issue of *Think.* I also consider how philosophical puzzles about holes show up in more practical and applied areas, for example in my research on gender and pregnancy, where women have been caricatured as having ‘leaky bodies’ with foetuses as free-floating individuals in the niche of the womb. I have written about the metaphysics of pregnancy and its ethical implications in *Aeon* where I have also written specifically about the doughnut hole – indeed, it was that *Aeon* article that led to my being head-hunted for this book contract!
+
+SL: What are the philosophical puzzles that some of the other chapters discuss?
+
+SF: They are wide-ranging in many different areas of philosophy: epistemology, including sceptical doubt (via the hangover) and the problem of induction (via being tasty today but maybe not tomorrow); the philosophy of mind, including the puzzle of consciousness (via the zombie chef); aesthetics, including the contents and context of disgust (via pongy cheese) and the objectivity of taste (via wine and the sommelier); the philosophy of logic and mathematics, including self-reference paradoxes (via the baker who bakes for all those who do not bake for themselves) and sizes of infinity (via the infinitely divisible and infinitely growing pizza); and, as we have already mentioned, metaphysics, including the puzzle of composition (via the monstrous turducken), the nature of constitution (via chips and the potato), and individuation and identity (via two peas in a pod). There are more that I will leave as a surprise for those who buy the book!
+
+SL: Can you say a little more about what the peas in the pod demonstrate?
+
+SF: The issue with the two peas in the pod is whether they can be *identical to* but not *identified with* each other, or in other words, whether they are qualitatively indistinguishable yet quantitatively distinct. When we think of the two peas in a pod (in the metaphorical sense of comparing similar things with being like ‘two peas in a pod’) we have already postulated that there is more than one pea (or more than one thing) there – namely, we specified that there are precisely two. But what if the peas were so similar as to be indistinguishable – how would we know there are two, and not one? If we consider those peas being exactly alike in every way, the question arises as to whether there really are multiple things there – after all, what could it be that justifies or grounds their supposed distinction, if they have no distinguishable features? Without some fancy theoretical footwork, allowing for distinct yet indiscernible things throws our ability to count out the window.
+
+‘Food can raise specific philosophical questions that other entities might not do quite so directly – for instance, the ethics of veganism or the metaphysics of “you are what you eat”.’
+
+SL: And what inspired this example of the peas in the pod?
+
+SF: It is something like a remix of Max Black’s two-sphere universe from his paper ‘The Identity of Indiscernibles’ in *Mind*, related, as the paper’s title suggests, to the principle of the identity of indiscernibles (which itself, as the principle’s name suggests, is about indiscernible things being identified as one). I love that paper because it is set up as a dialogue, like another favourite of mine by David and Stephanie Lewis on ‘Holes’ in the *Australasian Journal of Philosophy*. Whilst these are fairly modern Western examples, lots of ancient philosophy from around the world was practised and written in dialogue form, which I find can be more engaging than a prose essay (as much of philosophy is written these days). This is why my book too is written with dialogue in every chapter, structured as a vignette around some food-based scenario, to make for an easier read!
+
+‘The issue with the two peas in the pod is whether they can be *identical to* but not *identified with* each other, or in other words, whether they are qualitatively indistinguishable yet quantitatively distinct.’
+
+SL: So, it seems your book covers some classic puzzles in an ancient form with a foody, contemporary twist. What other perspectives or formats do you bring into the book?
+
+SF: I was trained in analytic philosophy and this definitely shows, but I attempt to approach philosophical puzzles with many different traditions and thinkers in mind, including the metaphysics of Avicenna and the Vaiśeṣika school, the epistemology of the Mīmāṃsā and Vedānta schools, the teachings of Zhuangzi and Mullā Ṣadrā, Ḥasdai Crescas on infinity, Nāgārjuna on emptiness, Igbo aesthetics, Buddhist logic, and African philosophy of time, all of which and more are referenced in the sections for further resources that also include encyclopaedia entries, magazine articles, podcast episodes, comic strips, and videos, for a multi-media approach. Amongst all this variety, I hope there is something for everyone!
+
+SL: Thanks! *What’s in a Doughnut Hole? And Other Philosophical Food for Thought* can be purchased from the publisher, Icon Books.
